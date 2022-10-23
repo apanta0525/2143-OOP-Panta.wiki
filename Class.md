@@ -13,4 +13,5 @@ Classes are templates for objects. They define the variables and methods that ob
  So, if you create an object called "myDog" that is an instance of the "Dog" class, then "myDog" will have the variables and methods defined by the "Dog" class
 
 </p>
-![class](https://user-images.githubusercontent.com/112501963/197409371-f92303b1-888f-46e5-b775-dcc4a21ec675.png)
+![class](https://user-images.githubusercontent.com/112501963/197409572-91e30a7a-8dae-471a-a684-7f3f377b8fc2.png)
+
